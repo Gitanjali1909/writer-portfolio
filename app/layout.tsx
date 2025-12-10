@@ -14,20 +14,30 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Gitanjali Soni | Content Writer & Storyteller",
+  title: "Gitanjali Soni | Content Writer",
   description:
-    "Professional content writer specializing in blogs, long-form articles, storytelling, and social media content. Crafting words that connect and convert.",
-  keywords: ["content writer", "copywriter", "blog writer", "storytelling", "freelance writer"],
+    "Content writer focusing on technology, learning-based articles, and thoughtful book review content. Creating clear, structured, and research-backed writing.",
+  keywords: [
+    "content writer",
+    "tech writer",
+    "blog writer",
+    "technology articles",
+    "developer content",
+    "book reviews",
+    "research-backed content",
+  ],
   authors: [{ name: "Gitanjali Soni" }],
   openGraph: {
-    title: "Gitanjali Soni | Content Writer & Storyteller",
-    description: "Professional content writer crafting words that connect and convert.",
+    title: "Gitanjali Soni | Content Writer",
+    description:
+      "Content writer specializing in tech blogs, explainer articles, and structured book-review based content.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Gitanjali Soni | Content Writer & Storyteller",
-    description: "Professional content writer crafting words that connect and convert.",
+    title: "Gitanjali Soni | Content Writer",
+    description:
+      "Content writer specializing in tech blogs, explainer articles, and structured book-review based content.",
   },
 };
 

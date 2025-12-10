@@ -5,10 +5,11 @@ import { motion } from "framer-motion"
 import { Send, Mail, ArrowUpRight } from "lucide-react"
 
 const socialLinks = [
-  { name: "LinkedIn", href: "https://linkedin.com", icon: "in" },
-  { name: "Medium", href: "https://medium.com", icon: "M" },
-  { name: "Instagram", href: "https://instagram.com", icon: "ig" },
-  { name: "Twitter", href: "https://twitter.com", icon: "X" },
+  { name: "LinkedIn", href: "https://www.linkedin.com/in/gitanjali-soni/", icon: "in" },
+  { name: "Medium", href: "https://gitanjalisoni.medium.com/", icon: "M" },
+  { name: "Instagram", href: "https://www.instagram.com/ginni.talks/", icon: "ig" },
+  { name: "Goodreads", href: "https://www.goodreads.com/user/show/157322667-gitanjali", icon: "gr" },
+  { name: "Dev Portfolio", href: "https://gitanjaliportfolio.vercel.app/", icon: "dev" },
 ]
 
 export function Contact() {
@@ -45,25 +46,24 @@ export function Contact() {
             transition={{ duration: 0.6 }}
           >
             <p className="text-sm text-muted-foreground tracking-widest uppercase mb-3">Contact</p>
-            <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-6">Let's work together</h2>
+            <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-6">Let's connect</h2>
             <p className="text-muted-foreground leading-relaxed mb-8 max-w-md">
-              Have a project in mind? I'd love to hear about it. Drop me a message and I'll get back to you within 24
-              hours.
+              Interested in collaborating, sharing ideas, or just saying hi? Drop me a message and I’ll get back to you soon.
             </p>
 
             <div className="mb-8">
               <a
-                href="mailto:hello@sarahmitchell.com"
+                href="mailto:gitanjalisoni@example.com"
                 className="inline-flex items-center gap-2 text-foreground hover:text-muted-foreground transition-colors"
               >
                 <Mail size={18} />
-                <span>hello@sarahmitchell.com</span>
+                <span>gitanjalisoni2003@gmail.com</span>
               </a>
             </div>
 
             <div>
               <p className="text-xs text-muted-foreground tracking-widest uppercase mb-4">Find me on</p>
-              <div className="flex gap-4">
+              <div className="flex gap-4 flex-wrap">
                 {socialLinks.map((link) => (
                   <a
                     key={link.name}

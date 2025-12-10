@@ -3,36 +3,42 @@
 import { motion } from "framer-motion"
 import { FileText, BookOpen, MessageSquare, Share2, BookMarked, Sparkles } from "lucide-react"
 
-const service = [
+const services = [
   {
     icon: FileText,
     title: "Blog Writing",
-    description: "SEO-optimized blog posts that inform, engage, and drive organic traffic to your site.",
+    description:
+      "SEO-friendly and beginner-focused tech blogs and articles, written for clarity and engagement.",
   },
   {
     icon: BookOpen,
     title: "Long-form Articles",
-    description: "In-depth pieces that establish thought leadership and build trust with your audience.",
+    description:
+      "Well-researched pieces that explain complex topics simply, including tech tutorials and guides.",
   },
   {
     icon: MessageSquare,
     title: "Storytelling Posts",
-    description: "Narrative-driven content that connects emotionally and makes your brand memorable.",
+    description:
+      "Narrative-driven content inspired by books or personal insights, creating a connection with readers.",
   },
   {
     icon: Share2,
     title: "Social Media Content",
-    description: "Scroll-stopping captions and threads that spark conversation and grow your community.",
+    description:
+      "Instagram posts, threads, and captions that communicate ideas clearly and creatively.",
   },
   {
     icon: BookMarked,
     title: "Book-related Content",
-    description: "Reviews, author interviews, reading guides, and literary content for book lovers.",
+    description:
+      "Reviews, reflections, and reading notes designed to inform and engage book lovers.",
   },
   {
     icon: Sparkles,
     title: "Brand Voice Development",
-    description: "Finding and refining the unique voice that makes your brand unmistakably yours.",
+    description:
+      "Helping define a consistent tone and style for your writing or social accounts.",
   },
 ]
 
@@ -65,8 +71,7 @@ export function Services() {
           <p className="text-sm text-muted-foreground tracking-widest uppercase mb-3">Services</p>
           <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">How I can help</h2>
           <p className="text-muted-foreground max-w-xl">
-            From quick social posts to comprehensive brand narratives, I craft content tailored to your goals and
-            audience.
+            These are the types of content I specialize in. 
           </p>
         </motion.div>
 
@@ -77,7 +82,7 @@ export function Services() {
           viewport={{ once: true }}
           className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
         >
-          {service.map((service) => (
+          {services.map((service) => (
             <motion.div key={service.title} variants={item} className="group">
               <div className="mb-4">
                 <service.icon

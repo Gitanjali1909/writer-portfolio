@@ -8,13 +8,14 @@ export function Hero() {
   return (
     <section className="min-h-screen flex items-center justify-center px-6 pt-24 pb-16">
       <div className="max-w-4xl mx-auto">
+
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-sm text-muted-foreground tracking-widest uppercase mb-6"
         >
-          Good afternoon
+          Hello there,
         </motion.p>
 
         <motion.h1
@@ -23,7 +24,7 @@ export function Hero() {
           transition={{ duration: 0.7, delay: 0.3 }}
           className="font-serif text-4xl md:text-5xl lg:text-6xl leading-tight text-foreground mb-8 text-balance"
         >
-          I'm a content writer who believes every brand has a story worth telling.
+          I write clear, thoughtful content that makes complex ideas easier to understand.
         </motion.h1>
 
         <motion.p
@@ -32,9 +33,9 @@ export function Hero() {
           transition={{ duration: 0.7, delay: 0.5 }}
           className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-2xl mb-10"
         >
-          Words are how I make sense of the world—and how I help others make sense of theirs. Whether it's a brand
-          finding its voice, a founder sharing their journey, or a reader discovering something that sticks, I craft
-          content that feels human first.
+          My work lives at the intersection of technology, learning, and storytelling. From beginner-friendly tech
+          blogs to book-inspired reflections, I focus on writing that’s structured, honest, and useful content that
+          respects the reader and leaves them with clarity, not confusion.
         </motion.p>
 
         <motion.div
@@ -76,6 +77,7 @@ export function Hero() {
             </motion.div>
           </Link>
         </motion.div>
+
       </div>
     </section>
   )
