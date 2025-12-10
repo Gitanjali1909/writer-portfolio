@@ -56,6 +56,13 @@ export function Hero() {
           >
             Get in Touch
           </Link>
+          <Link
+            href="/gitanjali_content_writer.pdf" 
+            target="_blank"
+            className="inline-flex items-center px-6 py-3 bg-foreground text-background text-sm tracking-wide hover:bg-foreground/90 transition-colors duration-200"
+          >
+            View Resume
+          </Link>
         </motion.div>
 
         <motion.div
